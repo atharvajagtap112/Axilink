@@ -596,3 +596,8 @@ If you find this project useful, please consider giving it a ⭐!
 [⬆ Back to Top](#-axilink)
 
 </div>
+
+
+---
+
+<p align="center">Built by <a href="https://atharvax.me"><b>Atharva Jagtap</b></a> · Software Developer · <a href="https://atharvax.me">atharvax.me</a></p>
